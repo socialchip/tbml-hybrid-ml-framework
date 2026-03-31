@@ -1,0 +1,50 @@
+# ============================================================
+# TBML Hybrid ML Framework — Python Dependencies
+# Compatible with Python 3.10+
+# ============================================================
+
+# Core data science
+numpy>=1.24.0
+pandas>=2.0.0
+scipy>=1.11.0
+
+# Machine learning
+scikit-learn>=1.3.0
+xgboost>=2.0.0
+imbalanced-learn>=0.11.0        # SMOTE-ENN resampling
+
+# Deep learning (Autoencoder)
+tensorflow>=2.14.0
+keras>=2.14.0
+
+# Hyperparameter optimization
+optuna>=3.4.0
+
+# Explainability
+shap>=0.44.0
+
+# Graph features (counterparty network)
+networkx>=3.2.0
+
+# Visualization
+matplotlib>=3.7.0
+seaborn>=0.12.0
+plotly>=5.17.0
+
+# Configuration management
+pyyaml>=6.0.0
+
+# Progress bars
+tqdm>=4.66.0
+
+# Reporting & outputs
+jinja2>=3.1.0
+tabulate>=0.9.0
+
+# Testing
+pytest>=7.4.0
+pytest-cov>=4.1.0
+
+# Utilities
+joblib>=1.3.0
+python-dateutil>=2.8.2
